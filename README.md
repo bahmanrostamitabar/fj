@@ -1,25 +1,11 @@
 # Forecasting with Julia — book source
 
-Quarto book scaffold (the same toolchain as <https://r4ds.hadley.nz>). Every
-chapter is currently an **outline stub** — scope note and topic list only, no
-written prose.
-
-## Before you start
-
-1. **Title is a placeholder.** Edit `title:` and `subtitle:` in `_quarto.yml`.
-   (Current placeholder: *Forecasting: Theory and Computation — with Julia*.)
-2. **Set your repository URL.** Replace `repo-url` in `_quarto.yml` with the
-   repo you actually publish from.
-3. **Author** is inferred from your GitHub handle — confirm it in `_quarto.yml`.
 
 ## Prerequisites
 
 - [Quarto](https://quarto.org) >= 1.5 (needed for the native `engine: julia`).
 - [Julia](https://julialang.org) — only required once you turn on code
-  execution. Example chunks are currently `#| eval: false`, so the site renders
-  without Julia. To execute Julia chunks, add the runner once:
-  `julia -e 'using Pkg; Pkg.add("QuartoNotebookRunner")'` and set
-  `#| eval: true`.
+
 
 ## Build locally
 
