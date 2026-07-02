@@ -1,0 +1,580 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Forecasting: Theory and Computation",
+    "section": "",
+    "text": "Preface\nThis book is about forecasting, and about doing it in Julia. It is organised by the shape of the forecasting problem — one series, many series, series with drivers, structured systems, hard targets — rather than by method name, on the view that practitioners choose methods by problem type, not the other way round.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#why-julia",
+    "href": "index.html#why-julia",
+    "title": "Forecasting: Theory and Computation",
+    "section": "Why Julia",
+    "text": "Why Julia",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#how-this-book-is-organised",
+    "href": "index.html#how-this-book-is-organised",
+    "title": "Forecasting: Theory and Computation",
+    "section": "How this book is organised",
+    "text": "How this book is organised",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#conventions",
+    "href": "index.html#conventions",
+    "title": "Forecasting: Theory and Computation",
+    "section": "Conventions",
+    "text": "Conventions",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html",
+    "href": "chapters/01-introduction.html",
+    "title": "1  Introduction to forecasting",
+    "section": "",
+    "text": "1.1 Scope\nWhat forecasting is, what it is not, and the questions the rest of the book answers. Establishes the problem-shaped organisation used throughout.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to forecasting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html#outline",
+    "href": "chapters/01-introduction.html#outline",
+    "title": "1  Introduction to forecasting",
+    "section": "1.2 Outline",
+    "text": "1.2 Outline\n\nForecasting versus prediction, projection, and planning\nThe forecasting task: horizon, frequency, quantity of interest\nA map of the book: from one series to structured systems\nThe running datasets used across chapters",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to forecasting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction.html#notes",
+    "href": "chapters/01-introduction.html#notes",
+    "title": "1  Introduction to forecasting",
+    "section": "1.3 Notes",
+    "text": "1.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to forecasting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-good-forecast.html",
+    "href": "chapters/02-good-forecast.html",
+    "title": "2  What makes a good forecast",
+    "section": "",
+    "text": "2.1 Scope\nThe properties a forecast is judged on, kept conceptual and separate from the metrics of Chapter 5.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>What makes a good forecast</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-good-forecast.html#outline",
+    "href": "chapters/02-good-forecast.html#outline",
+    "title": "2  What makes a good forecast",
+    "section": "2.2 Outline",
+    "text": "2.2 Outline\n\nAccuracy, calibration, sharpness, robustness\nPoint versus distributional quality\nDecision-relevance as a property, not an afterthought\nWhy ‘good’ depends on the downstream use",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>What makes a good forecast</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-good-forecast.html#notes",
+    "href": "chapters/02-good-forecast.html#notes",
+    "title": "2  What makes a good forecast",
+    "section": "2.3 Notes",
+    "text": "2.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>What makes a good forecast</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-approach.html",
+    "href": "chapters/03-approach.html",
+    "title": "3  How to approach a forecasting model",
+    "section": "",
+    "text": "3.1 Scope\nA disciplined workflow for framing and building a forecasting model, and the common interface (fit! / forecast / backtest) the book builds against.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>How to approach a forecasting model</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-approach.html#outline",
+    "href": "chapters/03-approach.html#outline",
+    "title": "3  How to approach a forecasting model",
+    "section": "3.2 Outline",
+    "text": "3.2 Outline\n\nFraming the task before choosing a method\nThe common interface: fit!, forecast, backtest\nData splits for temporal problems (preview of Chapter 6)\nA minimal end-to-end example",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>How to approach a forecasting model</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-approach.html#notes",
+    "href": "chapters/03-approach.html#notes",
+    "title": "3  How to approach a forecasting model",
+    "section": "3.3 Notes",
+    "text": "3.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>How to approach a forecasting model</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-know-your-data.html",
+    "href": "chapters/04-know-your-data.html",
+    "title": "4  Know your data",
+    "section": "",
+    "text": "4.1 Scope\nStructure, exploration, decomposition, and feature engineering for temporal data.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Know your data</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-know-your-data.html#outline",
+    "href": "chapters/04-know-your-data.html#outline",
+    "title": "4  Know your data",
+    "section": "4.2 Outline",
+    "text": "4.2 Outline\n\nTime-series structures and index handling\nExploration: trend, seasonality, cycles, anomalies\nDecomposition (additive/multiplicative, STL-style)\nCalendar and Fourier feature engineering",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Know your data</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-know-your-data.html#notes",
+    "href": "chapters/04-know-your-data.html#notes",
+    "title": "4  Know your data",
+    "section": "4.3 Notes",
+    "text": "4.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Know your data</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-accuracy.html",
+    "href": "chapters/05-accuracy.html",
+    "title": "5  Forecast accuracy evaluation",
+    "section": "",
+    "text": "5.1 Scope\nPoint-forecast error measurement and its pitfalls; scale-free metrics.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Forecast accuracy evaluation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-accuracy.html#outline",
+    "href": "chapters/05-accuracy.html#outline",
+    "title": "5  Forecast accuracy evaluation",
+    "section": "5.2 Outline",
+    "text": "5.2 Outline\n\nScale-dependent versus scale-free errors\nMASE, sMAPE, and their failure modes\nError decomposition and diagnostics\nAggregating errors across series and horizons",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Forecast accuracy evaluation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-accuracy.html#notes",
+    "href": "chapters/05-accuracy.html#notes",
+    "title": "5  Forecast accuracy evaluation",
+    "section": "5.3 Notes",
+    "text": "5.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Forecast accuracy evaluation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-backtesting.html",
+    "href": "chapters/06-backtesting.html",
+    "title": "6  Backtesting and temporal validation",
+    "section": "",
+    "text": "6.1 Scope\nEvaluation protocol for temporal data: the single most common source of invalid forecasting results.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Backtesting and temporal validation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-backtesting.html#outline",
+    "href": "chapters/06-backtesting.html#outline",
+    "title": "6  Backtesting and temporal validation",
+    "section": "6.2 Outline",
+    "text": "6.2 Outline\n\nRolling-origin (prequential) evaluation\nHorizon-aware splits; expanding versus sliding windows\nData leakage and look-ahead bias\nReproducible backtests against the common interface",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Backtesting and temporal validation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-backtesting.html#notes",
+    "href": "chapters/06-backtesting.html#notes",
+    "title": "6  Backtesting and temporal validation",
+    "section": "6.3 Notes",
+    "text": "6.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Backtesting and temporal validation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-probabilistic-foundations.html",
+    "href": "chapters/07-probabilistic-foundations.html",
+    "title": "7  Probabilistic forecasting fundamentals",
+    "section": "",
+    "text": "7.1 Scope\nPredictive distributions and how they are scored, introduced early so later methods are probabilistic by default.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Probabilistic forecasting fundamentals</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-probabilistic-foundations.html#outline",
+    "href": "chapters/07-probabilistic-foundations.html#outline",
+    "title": "7  Probabilistic forecasting fundamentals",
+    "section": "7.2 Outline",
+    "text": "7.2 Outline\n\nPredictive distributions, quantiles, prediction intervals\nProper scoring rules: log score, CRPS, pinball loss\nCalibration and the probability integral transform (PIT)\nSharpness subject to calibration",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Probabilistic forecasting fundamentals</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-probabilistic-foundations.html#notes",
+    "href": "chapters/07-probabilistic-foundations.html#notes",
+    "title": "7  Probabilistic forecasting fundamentals",
+    "section": "7.3 Notes",
+    "text": "7.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Probabilistic forecasting fundamentals</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-baselines.html",
+    "href": "chapters/08-baselines.html",
+    "title": "8  Baselines and benchmarks",
+    "section": "",
+    "text": "8.1 Scope\nThe bottom rung every method is measured against.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Baselines and benchmarks</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-baselines.html#outline",
+    "href": "chapters/08-baselines.html#outline",
+    "title": "8  Baselines and benchmarks",
+    "section": "8.2 Outline",
+    "text": "8.2 Outline\n\nNaive, seasonal-naive, drift, mean\nWhy strong baselines are hard to beat\nBenchmark suites and honest comparison\nReporting relative skill",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Baselines and benchmarks</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-baselines.html#notes",
+    "href": "chapters/08-baselines.html#notes",
+    "title": "8  Baselines and benchmarks",
+    "section": "8.3 Notes",
+    "text": "8.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Baselines and benchmarks</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-ets.html",
+    "href": "chapters/09-ets.html",
+    "title": "9  Exponential smoothing and ETS",
+    "section": "",
+    "text": "9.1 Scope\nState-space exponential smoothing as the single-series workhorse.",
+    "crumbs": [
+      "Forecasting a single series",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Exponential smoothing and ETS</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-ets.html#outline",
+    "href": "chapters/09-ets.html#outline",
+    "title": "9  Exponential smoothing and ETS",
+    "section": "9.2 Outline",
+    "text": "9.2 Outline\n\nSimple, trend, and seasonal smoothing\nETS as a state-space model\nAutomatic selection with StateSpaceModels.jl (auto_ets)\nPrediction intervals from the state-space form",
+    "crumbs": [
+      "Forecasting a single series",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Exponential smoothing and ETS</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-ets.html#notes",
+    "href": "chapters/09-ets.html#notes",
+    "title": "9  Exponential smoothing and ETS",
+    "section": "9.3 Notes",
+    "text": "9.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Forecasting a single series",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Exponential smoothing and ETS</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/15-local-to-global.html",
+    "href": "chapters/15-local-to-global.html",
+    "title": "10  From local to global models",
+    "section": "",
+    "text": "10.1 Scope\nThe shift from per-series (local) models to one model trained across many series (global). Cross-learning lives here, not in the coherence part.",
+    "crumbs": [
+      "Forecasting many series",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>From local to global models</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/15-local-to-global.html#outline",
+    "href": "chapters/15-local-to-global.html#outline",
+    "title": "10  From local to global models",
+    "section": "10.2 Outline",
+    "text": "10.2 Outline\n\nLocal versus global model definitions\nWhy cross-learning helps, and when it fails\nPooling and normalisation across series\nData layout for global training",
+    "crumbs": [
+      "Forecasting many series",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>From local to global models</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/15-local-to-global.html#notes",
+    "href": "chapters/15-local-to-global.html#notes",
+    "title": "10  From local to global models",
+    "section": "10.3 Notes",
+    "text": "10.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Forecasting many series",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>From local to global models</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/20-covariates.html",
+    "href": "chapters/20-covariates.html",
+    "title": "11  Incorporating covariates",
+    "section": "",
+    "text": "11.1 Scope\nAdding drivers to a forecast — the canonical home for exogenous handling.",
+    "crumbs": [
+      "Forecasting with exogenous variables",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Incorporating covariates</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/20-covariates.html#outline",
+    "href": "chapters/20-covariates.html#outline",
+    "title": "11  Incorporating covariates",
+    "section": "11.2 Outline",
+    "text": "11.2 Outline\n\nLeading, lagging, and contemporaneous covariates\nKnown-future versus estimated-future covariates\nEvents, holidays, and interventions as covariates\nCovariates under the common interface",
+    "crumbs": [
+      "Forecasting with exogenous variables",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Incorporating covariates</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/20-covariates.html#notes",
+    "href": "chapters/20-covariates.html#notes",
+    "title": "11  Incorporating covariates",
+    "section": "11.3 Notes",
+    "text": "11.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Forecasting with exogenous variables",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Incorporating covariates</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/25-hierarchies.html",
+    "href": "chapters/25-hierarchies.html",
+    "title": "12  Hierarchical and grouped structures",
+    "section": "",
+    "text": "12.1 Scope\nForecasts that must add up across a structure.",
+    "crumbs": [
+      "Coherent forecasting",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Hierarchical and grouped structures</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/25-hierarchies.html#outline",
+    "href": "chapters/25-hierarchies.html#outline",
+    "title": "12  Hierarchical and grouped structures",
+    "section": "12.2 Outline",
+    "text": "12.2 Outline\n\nAggregation constraints and coherence\nHierarchical versus grouped structures\nBottom-up, top-down, middle-out\nSetting up a hierarchy in code",
+    "crumbs": [
+      "Coherent forecasting",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Hierarchical and grouped structures</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/25-hierarchies.html#notes",
+    "href": "chapters/25-hierarchies.html#notes",
+    "title": "12  Hierarchical and grouped structures",
+    "section": "12.3 Notes",
+    "text": "12.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Coherent forecasting",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Hierarchical and grouped structures</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/28-intermittent-count.html",
+    "href": "chapters/28-intermittent-count.html",
+    "title": "13  Intermittent and count data",
+    "section": "",
+    "text": "13.1 Scope\nTargets that are sparse, zero-inflated, or integer-valued.",
+    "crumbs": [
+      "Hard targets",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Intermittent and count data</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/28-intermittent-count.html#outline",
+    "href": "chapters/28-intermittent-count.html#outline",
+    "title": "13  Intermittent and count data",
+    "section": "13.2 Outline",
+    "text": "13.2 Outline\n\nCroston and its variants\nINARMA / INGARCH via CountTimeSeries.jl\nZero-inflation and overdispersion\nEvaluating intermittent forecasts",
+    "crumbs": [
+      "Hard targets",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Intermittent and count data</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/28-intermittent-count.html#notes",
+    "href": "chapters/28-intermittent-count.html#notes",
+    "title": "13  Intermittent and count data",
+    "section": "13.3 Notes",
+    "text": "13.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Hard targets",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Intermittent and count data</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/31-pipelines.html",
+    "href": "chapters/31-pipelines.html",
+    "title": "14  Pipelines and reproducibility",
+    "section": "",
+    "text": "14.1 Scope\nTurning a notebook into a production pipeline.",
+    "crumbs": [
+      "Production",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Pipelines and reproducibility</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/31-pipelines.html#outline",
+    "href": "chapters/31-pipelines.html#outline",
+    "title": "14  Pipelines and reproducibility",
+    "section": "14.2 Outline",
+    "text": "14.2 Outline\n\nData contracts and validation\nRetraining cadence and versioning\nFeature and artifact stores\nReproducible environments in Julia",
+    "crumbs": [
+      "Production",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Pipelines and reproducibility</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/31-pipelines.html#notes",
+    "href": "chapters/31-pipelines.html#notes",
+    "title": "14  Pipelines and reproducibility",
+    "section": "14.3 Notes",
+    "text": "14.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Production",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Pipelines and reproducibility</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/35-forecasts-to-decisions.html",
+    "href": "chapters/35-forecasts-to-decisions.html",
+    "title": "15  From forecasts to decisions",
+    "section": "",
+    "text": "15.1 Scope\nClosing the gap between a forecast and the action it informs.",
+    "crumbs": [
+      "Forecasting for decisions",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>From forecasts to decisions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/35-forecasts-to-decisions.html#outline",
+    "href": "chapters/35-forecasts-to-decisions.html#outline",
+    "title": "15  From forecasts to decisions",
+    "section": "15.2 Outline",
+    "text": "15.2 Outline\n\nThe predict-then-optimize gap\nValue-based versus accuracy-based evaluation\nDecisions under a predictive distribution\nAligning the forecast with the decision",
+    "crumbs": [
+      "Forecasting for decisions",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>From forecasts to decisions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/35-forecasts-to-decisions.html#notes",
+    "href": "chapters/35-forecasts-to-decisions.html#notes",
+    "title": "15  From forecasts to decisions",
+    "section": "15.3 Notes",
+    "text": "15.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Forecasting for decisions",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>From forecasts to decisions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/38-causal.html",
+    "href": "chapters/38-causal.html",
+    "title": "16  Causal forecasting",
+    "section": "",
+    "text": "16.1 Scope\nInterventions and counterfactuals in forecasting.",
+    "crumbs": [
+      "Frontiers",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Causal forecasting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/38-causal.html#outline",
+    "href": "chapters/38-causal.html#outline",
+    "title": "16  Causal forecasting",
+    "section": "16.2 Outline",
+    "text": "16.2 Outline\n\nCorrelation versus intervention\nCounterfactual forecasts\nWhat predictive covariates cannot deliver\nAssumptions and their fragility",
+    "crumbs": [
+      "Frontiers",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Causal forecasting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/38-causal.html#notes",
+    "href": "chapters/38-causal.html#notes",
+    "title": "16  Causal forecasting",
+    "section": "16.3 Notes",
+    "text": "16.3 Notes\n\n\n# using StateSpaceModels\n1 + 1",
+    "crumbs": [
+      "Frontiers",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Causal forecasting</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Note\n\n\n\nNo references have been added yet. Populate references.bib with your own verified entries; citations then render here automatically via [@key].",
+    "crumbs": [
+      "References"
+    ]
+  }
+]
