@@ -1,0 +1,26 @@
+# Preface {.unnumbered}
+
+::: {.callout-important}
+## Draft scaffold
+This site is an **outline scaffold**, not a finished book. Every chapter file
+currently holds a short scope note and a topic list drawn from the agreed table
+of contents — no written text, data, or citations have been generated. Replace
+each stub with your own prose as you write.
+:::
+
+This book is about forecasting, and about doing it in
+[Julia](https://julialang.org). It is organised by the *shape of the
+forecasting problem* — one series, many series, series with drivers,
+structured systems, hard targets — rather than by method name, on the view that
+practitioners choose methods by problem type, not the other way round.
+
+## Why Julia
+
+
+
+## How this book is organised
+
+
+## Conventions
+
+

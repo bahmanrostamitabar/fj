@@ -1,0 +1,82 @@
+project:
+  type: book
+  output-dir: _book
+
+# The Julia engine requires Quarto >= 1.5 and a working Julia install with the
+# QuartoNotebookRunner package. See README.md. Code execution is currently
+# turned OFF per-chunk (eval: false) so the site renders without a Julia
+# toolchain; switch it on as you add real code.
+engine: julia
+
+execute:
+  freeze: auto   # re-render a chapter only when it changes; commit _freeze/
+
+book:
+  # TITLE IS A PLACEHOLDER — not yet locked. Edit these two lines.
+  title: "Forecasting: Theory and Computation"
+  subtitle: "with Julia"
+  # AUTHOR inferred from your GitHub handle — confirm/replace.
+  author: "Resul Akay & Bahman Rostami-Tabar"
+  date: today
+  # REPLACE with the actual repository you will publish from.
+  repo-url: https://github.com/bahmanrostamitabar/fj
+  repo-branch: main
+  repo-actions: [edit, issue]
+  sidebar:
+    style: docked
+    collapse-level: 1
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - part: "Foundations"
+      chapters:
+        - chapters/01-introduction.qmd
+        - chapters/02-good-forecast.qmd
+        - chapters/03-approach.qmd
+        - chapters/04-know-your-data.qmd
+        - chapters/05-accuracy.qmd
+        - chapters/06-backtesting.qmd
+        - chapters/07-probabilistic-foundations.qmd
+        - chapters/08-baselines.qmd
+    - part: "Forecasting a single series"
+      chapters:
+        - chapters/09-ets.qmd
+    - part: "Forecasting many series"
+      chapters:
+        - chapters/15-local-to-global.qmd
+
+    - part: "Forecasting with exogenous variables"
+      chapters:
+        - chapters/20-covariates.qmd
+
+    - part: "Coherent forecasting"
+      chapters:
+        - chapters/25-hierarchies.qmd
+
+    - part: "Hard targets"
+      chapters:
+        - chapters/28-intermittent-count.qmd
+
+    - part: "Production"
+      chapters:
+        - chapters/31-pipelines.qmd
+
+    - part: "Forecasting for decisions"
+      chapters:
+        - chapters/35-forecasts-to-decisions.qmd
+
+    - part: "Frontiers"
+      chapters:
+        - chapters/38-causal.qmd
+
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo
+    code-link: true
+    code-copy: true
+    toc: true

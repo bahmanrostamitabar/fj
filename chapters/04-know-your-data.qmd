@@ -1,0 +1,27 @@
+# Know your data {#sec-know-your-data}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+Structure, exploration, decomposition, and feature engineering for temporal data.
+
+## Outline
+
+- Time-series structures and index handling
+- Exploration: trend, seasonality, cycles, anomalies
+- Decomposition (additive/multiplicative, STL-style)
+- Calendar and Fourier feature engineering
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

@@ -1,0 +1,27 @@
+# Pipelines and reproducibility {#sec-pipelines}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+Turning a notebook into a production pipeline.
+
+## Outline
+
+- Data contracts and validation
+- Retraining cadence and versioning
+- Feature and artifact stores
+- Reproducible environments in Julia
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

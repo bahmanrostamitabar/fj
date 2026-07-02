@@ -1,0 +1,27 @@
+# Incorporating covariates {#sec-covariates}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+Adding drivers to a forecast — the canonical home for exogenous handling.
+
+## Outline
+
+- Leading, lagging, and contemporaneous covariates
+- Known-future versus estimated-future covariates
+- Events, holidays, and interventions as covariates
+- Covariates under the common interface
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

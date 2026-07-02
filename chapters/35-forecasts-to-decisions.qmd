@@ -1,0 +1,27 @@
+# From forecasts to decisions {#sec-forecasts-to-decisions}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+Closing the gap between a forecast and the action it informs.
+
+## Outline
+
+- The predict-then-optimize gap
+- Value-based versus accuracy-based evaluation
+- Decisions under a predictive distribution
+- Aligning the forecast with the decision
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

@@ -1,0 +1,27 @@
+# Backtesting and temporal validation {#sec-backtesting}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+Evaluation protocol for temporal data: the single most common source of invalid forecasting results.
+
+## Outline
+
+- Rolling-origin (prequential) evaluation
+- Horizon-aware splits; expanding versus sliding windows
+- Data leakage and look-ahead bias
+- Reproducible backtests against the common interface
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

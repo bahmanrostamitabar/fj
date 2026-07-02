@@ -1,0 +1,27 @@
+# How to approach a forecasting model {#sec-approach}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+A disciplined workflow for framing and building a forecasting model, and the common interface (fit! / forecast / backtest) the book builds against.
+
+## Outline
+
+- Framing the task before choosing a method
+- The common interface: fit!, forecast, backtest
+- Data splits for temporal problems (preview of @sec-backtesting)
+- A minimal end-to-end example
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

@@ -1,0 +1,27 @@
+# From local to global models {#sec-local-to-global}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+The shift from per-series (local) models to one model trained across many series (global). Cross-learning lives here, not in the coherence part.
+
+## Outline
+
+- Local versus global model definitions
+- Why cross-learning helps, and when it fails
+- Pooling and normalisation across series
+- Data layout for global training
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

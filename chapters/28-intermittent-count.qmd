@@ -1,0 +1,27 @@
+# Intermittent and count data {#sec-intermittent-count}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+Targets that are sparse, zero-inflated, or integer-valued.
+
+## Outline
+
+- Croston and its variants
+- INARMA / INGARCH via CountTimeSeries.jl
+- Zero-inflation and overdispersion
+- Evaluating intermittent forecasts
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

@@ -1,0 +1,27 @@
+# What makes a good forecast {#sec-good-forecast}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+The properties a forecast is judged on, kept conceptual and separate from the metrics of @sec-accuracy.
+
+## Outline
+
+- Accuracy, calibration, sharpness, robustness
+- Point versus distributional quality
+- Decision-relevance as a property, not an afterthought
+- Why 'good' depends on the downstream use
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

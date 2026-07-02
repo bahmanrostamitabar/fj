@@ -1,0 +1,27 @@
+# Exponential smoothing and ETS {#sec-ets}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+State-space exponential smoothing as the single-series workhorse.
+
+## Outline
+
+- Simple, trend, and seasonal smoothing
+- ETS as a state-space model
+- Automatic selection with StateSpaceModels.jl (auto_ets)
+- Prediction intervals from the state-space form
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

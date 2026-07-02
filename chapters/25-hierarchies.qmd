@@ -1,0 +1,27 @@
+# Hierarchical and grouped structures {#sec-hierarchies}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+Forecasts that must add up across a structure.
+
+## Outline
+
+- Aggregation constraints and coherence
+- Hierarchical versus grouped structures
+- Bottom-up, top-down, middle-out
+- Setting up a hierarchy in code
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

@@ -1,0 +1,27 @@
+# Causal forecasting {#sec-causal}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+Interventions and counterfactuals in forecasting.
+
+## Outline
+
+- Correlation versus intervention
+- Counterfactual forecasts
+- What predictive covariates cannot deliver
+- Assumptions and their fragility
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

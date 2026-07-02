@@ -1,0 +1,9 @@
+# References {.unnumbered}
+
+::: {.callout-note}
+No references have been added yet. Populate `references.bib` with your own
+verified entries; citations then render here automatically via `[@key]`.
+:::
+
+::: {#refs}
+:::

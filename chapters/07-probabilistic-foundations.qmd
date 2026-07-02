@@ -1,0 +1,27 @@
+# Probabilistic forecasting fundamentals {#sec-prob-foundations}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+Predictive distributions and how they are scored, introduced early so later methods are probabilistic by default.
+
+## Outline
+
+- Predictive distributions, quantiles, prediction intervals
+- Proper scoring rules: log score, CRPS, pinball loss
+- Calibration and the probability integral transform (PIT)
+- Sharpness subject to calibration
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

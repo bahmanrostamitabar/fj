@@ -1,0 +1,27 @@
+# Baselines and benchmarks {#sec-baselines}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+The bottom rung every method is measured against.
+
+## Outline
+
+- Naive, seasonal-naive, drift, mean
+- Why strong baselines are hard to beat
+- Benchmark suites and honest comparison
+- Reporting relative skill
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```

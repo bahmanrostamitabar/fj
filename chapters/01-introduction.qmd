@@ -1,0 +1,27 @@
+# Introduction to forecasting {#sec-intro}
+
+::: {.callout-note}
+## Draft outline
+This chapter is a stub: scope note and topic list only. No prose, data, or citations have been written yet.
+:::
+
+## Scope
+
+What forecasting is, what it is not, and the questions the rest of the book answers. Establishes the problem-shaped organisation used throughout.
+
+## Outline
+
+- Forecasting versus prediction, projection, and planning
+- The forecasting task: horizon, frequency, quantity of interest
+- A map of the book: from one series to structured systems
+- The running datasets used across chapters
+
+## Notes
+
+<!-- Draft your prose here. Example Julia chunk (execution off): -->
+
+```{julia}
+#| eval: false
+# using StateSpaceModels
+1 + 1
+```
